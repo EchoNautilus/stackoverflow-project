@@ -1,0 +1,23 @@
+Raw data dump was downloaded from: https://archive.org/details/stackexchange
+
+Once raw data has been downloaded and extracted into XML, run through the pipeline to obtain the required parquet files.
+
+Size:
+
+/text/posts_body/part-000000.parquet to 005981.parquet:    ~31.8 GB (total for all parts)
+comments.parquet:                                          ~11.3 GB
+master_table.parquet:                                      ~4.3 GB
+posts_main.parquet:		                                   ~4.5 GB
+questions_engagement.parquet:	                           ~0.58 GB
+questions_labels.parquet:	                               ~0.16 GB
+questions_model_subset.parquet:	                           ~0.19 GB
+questions_tags.parquet:		                               ~0.29 GB
+questions_text_features.parquet:                           ~0.66 GB
+questions.parquet:		                                   ~1.6 GB
+tags.parquet:			                                   ~2 MB
+users.parquet:                                  		   ~1.6 GB
+votes.parquet:                                  		   ~2.7 GB
+
+Total size:                                                ~58.2 GB
+
+Deleted on 3 Feb 2026

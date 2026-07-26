@@ -1,0 +1,83 @@
+stackoverflow-project/
+│
+├── api/
+│   ├── config.py
+│   ├── encode_features.py
+│   ├── fetch_questions.py
+│   ├── inference.py
+│   ├── preprocess.py
+│   ├── run_dummy.py
+│   ├── fun.py
+│   └── README.md
+│
+├── artifacts/
+│   ├── lightgbm_final_model.txt
+│   ├── modeling_metadata.json
+│   ├── primary_tag_encoder.pkl
+│   └── taglist_hasher.pkl
+│
+├── extracted/                                   # EXTRACTED FROM .7z FILES
+│   ├── stackoverflow.com-PostHistory.XML
+│   ├── stackoverflow.com-Posts.XML
+│   ├── stackoverflow.com-Comments.XML
+│   ├── stackoverflow.com-Votes.XML
+│   ├── stackoverflow.com-Users.XML
+│   ├── stackoverflow.com-Badges.XML
+│   ├── stackoverflow.com-PostLinks.XML
+│   └── stackoverflow.com-Tags.XML
+│
+├── notebooks/
+│   ├── 01_parquet_processing/
+│   │   ├── convert_comments.ipynb
+│   │   ├── convert_posts.ipynb
+│   │   ├── convert_tags.ipynb
+│   │   ├── convert_users.ipynb
+│   │   ├── convert_votes.ipynb
+│   │   └── list_parquet_columns.ipynb
+│   │
+│   ├── 02_feature_extraction/
+│   │   ├── 01_create_questions_table.ipynb
+│   │   ├── ~~02_add_tag_features.ipynb~~          # NOT USED
+│   │   ├── 02A_add_tag_features.ipynb
+│   │   ├── 03_text_features.ipynb
+│   │   ├── 04_early_engagement.ipynb
+│   │   ├── 05_popularity_labels.ipynb
+│   │   └── 06_merge_master_table.ipynb
+│   │
+│   ├── 03_modeling/
+│   │   ├── 01_load_and_filter.ipynb
+│   │   ├── 02_feature_selection_encoding.ipynb
+│   │   ├── 03_baseline_modeling.ipynb
+│   │   └── 04_gradient_boosting_modeling.ipynb
+│   │
+│   └── X_sanity_checks/
+│       └── check_master_table.ipynb                # TO VERIFY MERGES
+
+├── parquet/
+│   ├── text/
+│   │   └── posts_body/
+│   │       ├── part-000000.parquet
+│   │       ├── ...
+│   │       └── part-005981.parquet
+│   ├── comments.parquet
+│   ├── master_table.parquet
+│   ├── posts_main.parquet
+│   ├── questions_engagement.parquet
+│   ├── questions_labels.parquet
+│   ├── questions_model_subset.parquet
+│   ├── questions_tags.parquet
+│   ├── questions_text_features.parquet
+│   ├── questions.parquet
+│   ├── tags.parquet
+│   ├── users.parquet
+│   └── votes.parquet
+|
+├── raw/                                            # FROM DATA DUMP SITE
+│   ├── stackoverflow.com-PostHistory.7z
+│   ├── stackoverflow.com-Posts.7z
+│   ├── stackoverflow.com-Comments.7z
+│   ├── stackoverflow.com-Votes.7z
+│   ├── stackoverflow.com-Users.7z
+│   ├── stackoverflow.com-Badges.7z
+│   ├── stackoverflow.com-PostLinks.7z
+│   └── stackoverflow.com-Tags.7z

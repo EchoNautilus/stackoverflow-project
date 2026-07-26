@@ -1,0 +1,31 @@
+{
+  "numeric_features": [
+    "Score",
+    "AnswerCount",
+    "CommentCount",
+    "tag_count",
+    "title_length",
+    "title_word_count",
+    "body_length",
+    "body_word_count",
+    "num_code_blocks",
+    "num_links",
+    "votes_10min",
+    "votes_1h",
+    "score_1h",
+    "comments_1h",
+    "avg_comment_length_1h",
+    "unique_commenters_1h"
+  ],
+  "categorical_features": [
+    "primary_tag",
+    "tag_list"
+  ],
+  "label": "popular_7d",
+  "hash_dim": 256,
+  "primary_tag_encoder": "E:\\S1\\Pembelajaran\\Semester 8\\New Scription [NEW]\\stackoverflow-project\\artifacts\\primary_tag_encoder.pkl",
+  "taglist_hasher": "E:\\S1\\Pembelajaran\\Semester 8\\New Scription [NEW]\\stackoverflow-project\\artifacts\\taglist_hasher.pkl",
+  "random_state": 42,
+  "train_size": 1600000,
+  "val_size": 400000
+}

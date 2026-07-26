@@ -1,0 +1,16 @@
+Raw data dump was downloaded from: https://archive.org/details/stackexchange
+
+Size:
+
+stackoverflow.com-PostHistory.7z:	36.8 GB
+stackoverflow.com-Posts.7z:		    22.4 GB
+stackoverflow.com-Comments.7z:		6.8 GB
+stackoverflow.com-Votes.7z:		    2.2 GB
+stackoverflow.com-Users.7z:		    0.96 GB
+stackoverflow.com-Badges.7z:		0.52 GB
+stackoverflow.com-PostLinks.7z:		0.14 GB
+stackoverflow.com-Tags.7z:		    1 MB
+
+Total size:				            66.7 GB
+
+Deleted on 2 Feb 2026
